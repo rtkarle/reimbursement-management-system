@@ -1,0 +1,49 @@
+# ── OS & Editor ──────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── PHP / Composer ───────────────────────────────────────────
+vendor/
+composer.lock
+
+# ── Environment & Secrets ────────────────────────────────────
+.env
+.env.local
+.env.production
+config/local.php
+
+# ── Uploads (user files — never commit) ──────────────────────
+uploads/*
+!uploads/.gitkeep
+
+# ── Logs ─────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Cache ────────────────────────────────────────────────────
+cache/
+tmp/
+opcache_reset.php
+
+# ── Debug / Dev tools ────────────────────────────────────────
+pages/debug_approvals.php
+_check*.php
+
+# ── Build artifacts ──────────────────────────────────────────
+node_modules/
+dist/
+*.min.css.map
+*.min.js.map
